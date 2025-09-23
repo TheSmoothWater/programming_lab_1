@@ -77,7 +77,7 @@ char* mysteryExplode(const char* str){
         strncat(newStrPtr, str, pointer1 - pointer2);
     }
     
-    printf("%s\n", newStrPtr);
+    // printf("%s\n", newStrPtr);
     // free(newStrPtr); // Until i know where I'm calling it from.
     return newStrPtr;
 
