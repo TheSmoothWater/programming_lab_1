@@ -4,7 +4,7 @@ CFLAGS = -Wall -g
 
 objects = lab1.o main.o
 
-TARGET = program
+TARGET = explode
 
 all : $(TARGET)
 
